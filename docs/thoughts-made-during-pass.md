@@ -1,0 +1,52 @@
+# Docs Pass Notes
+
+## `src\getting-started\what-is-popochiu.md`
+
+I started working on the pass on the docs I mentioned.
+
+### Dead link: Buggy Adventure
+
+- I discovered a dead link to the source code for [Buggy Adventure](https://agar3s.itch.io/unsolvedmysteries). The game also seems to be unlisted.
+- Broken link: <https://github.com/TalesOfUnsolvedMysteries/game_client>
+- Organization repositories: <https://github.com/orgs/TalesOfUnsolvedMysteries/repositories>
+- To me it looks like they hid the source code so they could sell the game on itch.io, but maybe abandoned the project.
+- I will skip over this since it's not relevant to my PR. Does it bother people if I post this here and make issues later when I am in the mood?
+- **Edit:** I'll probably detect other dead links, so maybe I'll just keep them local until I complete the PR.
+
+### Idea: Game showcase
+
+- It could be cool to have a more fleshed-out, dedicated example section (screenshots, links) of games, like you see on PowerQuest or the Explore tab on the AGS website.
+- Maybe a long-term goal. First we need to make it the best engine in the world 💪
+
+## `src\getting-started\installing-popochiu.md`
+
+- Installation steps are slightly out of date (e.g. the create new project button).
+- "Main Dock at the right": for me it was on the left, IIRC.
+
+## `src\getting-started\understanding-popochiu\popochiu-editor-atlas.md`
+
+- References the dock being on the right side. That wasn't true for me.
+- Maybe here or nearby hear the Project settings should be shouted out? I didn't even know that project settings were added alongside the plugin.
+- The Tools tab is missing from the screenshot.
+- The screenshots are numbered, but no text indicates what the numbers mean.
+- "Drawing Popochiu objects": is that really what happens? Maybe it's really meant to say something more like "drawing collision layers, aligning walk-to points". Not too confusing, but a bit confusing.
+- Minor feedback: the page starts using buzzwords that are not yet introduced, like "baseline". Maybe unavoidable.
+  - It would not be as bad if the links didn't take you to TODO pages.
+  - Maybe the "How to read this atlas" part should be above the glossary as a pre-warning.
+
+## `src\getting-started\understanding-popochiu\understanding-game-objects.md`
+
+- Characters can be linked into a room -> what does that mean exactly? Just placed into the room? or is linking a specific thing? Basically what does it mean to be and not be linked into a room.
+- Hotspot is "Usually drawn with a polygon." <- does a hotspot have any meaning without one? it has a polygon by default. Also, walkable areas are drawn with a polygon, but that is not mentioned, ya know?
+- "An invisible or visible area": hotspots are strictly invisible? Maybe this could be phrased in a different way. I understand what it's getting at, but it feels a bit inaccurate.
+
+## `src\getting-started\tutorials.md`
+
+- This file has inconsistent use of what parts of popochiu are to be "Proper Nouns" and which are "lower case"
+- A significant warning sign for these video tutorials is in order. I find them useful, but I know i have to put them through a significant translation layer for modern popochiu
+
+## `src\getting-started\example-resources.md`
+
+- Page lacks a header
+- "so that you don't need to clean the stage from unwanted stuff." <- I think I understand what this is saying, but don't think its clear.
+- "The game contains the latest working version of Popochiu." this is no longer true. Either it has to be updated with releases or maybe this needs to change.
