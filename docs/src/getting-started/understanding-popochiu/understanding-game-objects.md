@@ -31,5 +31,5 @@ The player's actions are routed to the object that was clicked or used. That obj
 - [Create the first room](../../your-first-adventure/rooms-and-interactions/create-the-first-room.md)
 - [Create characters](../../your-first-adventure/characters/create-characters.md)
 - [Add an inventory item](../../your-first-adventure/inventory/add-an-inventory-item.md)
-- [Script your first dialogue](../../your-first-adventure/dialogues/script-your-first-dialogue.md)
+- [Script your first dialog](../../your-first-adventure/dialogues/script-your-first-dialogue.md)
 - [Scripting Overview](../../guides/scripting/scripting-overview.md)
