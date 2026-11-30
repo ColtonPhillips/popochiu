@@ -50,3 +50,21 @@ I started working on the pass on the docs I mentioned.
 - Page lacks a header
 - "so that you don't need to clean the stage from unwanted stuff." <- I think I understand what this is saying, but don't think its clear.
 - "The game contains the latest working version of Popochiu." this is no longer true. Either it has to be updated with releases or maybe this needs to change.
+
+## `src\your-first-adventure\introduction.md`
+
+- mentions example game assets pack which is not yet complete
+- Links to tutorials section for more advanced sections, but in reality it doesn't have much links to advanced concepts
+
+## `src\your-first-adventure\game-setup\game-setup.md`
+
+- Image has #'d circles that are not defined, relics of older documentation, i think.
+  - Edit: Oh I see that you the following page refers to it. Hmm. Why not repeat the image on this page to easily reference it.
+- Should this hint or link to how you can edit these choices at a later date? It might be nice for encouraging experimentation. If you choose 9 Verb can you change your mind later?
+  - Though it does a good job of explaining game resolution on next page
+
+## `src\your-first-adventure\game-setup\set-game-resolution.md`
+
+- Refers to #s that are not on the same page.
+- "a bunch of project settings that are better kept coherent" Not sure what that refers to but i think i get the gist
+- feedback: since pixel games are also "2D" maybe High Res is a better name for it.
