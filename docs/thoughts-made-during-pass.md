@@ -68,3 +68,10 @@ I started working on the pass on the docs I mentioned.
 - Refers to #s that are not on the same page.
 - "a bunch of project settings that are better kept coherent" Not sure what that refers to but i think i get the gist
 - feedback: since pixel games are also "2D" maybe High Res is a better name for it.
+
+## `src\your-first-adventure\game-setup\select-game-gui.md`
+
+- Referencing image on another page, just not a fan of that choice
+- "getting its final form with Monkey Island 2: LeChuck's Revenge" Is it? Day of the tentacle arrived on the scene 2 years later for e.g. - not that vital tho.
+- A page like this could maybe use screenshots of sample game with each selection to compare.
+- "You can change your mind and apply a different template later"- is this documented? , looks like its the setup button that does this. It could be more explicitly stated!
