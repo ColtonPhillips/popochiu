@@ -91,3 +91,10 @@ I started working on the pass on the docs I mentioned.
 ## `src\your-first-adventure\characters\add-another-character.md`
 
 - Incredibly minor, but it might be nice to give an example of how since hes sitting down the baseline would be on his cheeks instead of his toes!
+
+## `src\your-first-adventure\characters\select-the-main-character.md`
+
+- Here it occurs to me that giving numbers on screenshots is harder to maintain because what if more details are needed in between 11 and 12 for e.g.
+- Screenshot out of date.
+- A bit minor but should this be titled "Select the player character" to match the engine verbiage
+- Or really its "player controlled character since this is now "day of the tentacle-ified"
