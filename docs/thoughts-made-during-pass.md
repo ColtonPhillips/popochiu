@@ -75,3 +75,15 @@ I started working on the pass on the docs I mentioned.
 - "getting its final form with Monkey Island 2: LeChuck's Revenge" Is it? Day of the tentacle arrived on the scene 2 years later for e.g. - not that vital tho.
 - A page like this could maybe use screenshots of sample game with each selection to compare.
 - "You can change your mind and apply a different template later"- is this documented? , looks like its the setup button that does this. It could be more explicitly stated!
+
+## `src\your-first-adventure\characters\create-characters.md`
+
+- Screenshots are out of date.
+  - Create Character button is technically correct but it's really a "plus" icon now
+- "This is the machine name", bit of an odd phrasing but I know what it means.
+- *** "The GUI template we selected shows the dialog lines as a caption at the bottom of the screen, but other ones show the dialog lines somewhere above the character's head. We are going to see how to position the text for those interfaces that use the over-head dialogs style."
+  - "we selected" - The Your First Adventure section of the documentation did not actually prescribe a particular game setup template
+  - Does this mean that the Dialog Position is just ignored for some gui selections?
+- "Since the engine doesn't know how high your sprite is (see "Under the hood" note below), that's for you to decide.?" - feels a bit awkward. Could maybe be appended to the previous sentence. Without context it kinda feels like "wait why is this talking about sprite height" ?
+- dialog position gizmo screenshot is out of date.
+- "The baseline of the text will always match the vertical position identified by the gizmo, so the text will be rendered vertically right above that point." As a first time reader I did my best to understand the under the hood section, and I probably do understand it okay enough, but a picture or two says 1000-2000 words and would make it much more clear!
