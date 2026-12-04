@@ -87,3 +87,7 @@ I started working on the pass on the docs I mentioned.
 - "Since the engine doesn't know how high your sprite is (see "Under the hood" note below), that's for you to decide.?" - feels a bit awkward. Could maybe be appended to the previous sentence. Without context it kinda feels like "wait why is this talking about sprite height" ?
 - dialog position gizmo screenshot is out of date.
 - "The baseline of the text will always match the vertical position identified by the gizmo, so the text will be rendered vertically right above that point." As a first time reader I did my best to understand the under the hood section, and I probably do understand it okay enough, but a picture or two says 1000-2000 words and would make it much more clear!
+
+## `src\your-first-adventure\characters\add-another-character.md`
+
+- Incredibly minor, but it might be nice to give an example of how since hes sitting down the baseline would be on his cheeks instead of his toes!
