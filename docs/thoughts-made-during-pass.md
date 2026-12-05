@@ -98,3 +98,15 @@ I started working on the pass on the docs I mentioned.
 - Screenshot out of date.
 - A bit minor but should this be titled "Select the player character" to match the engine verbiage
 - Or really its "player controlled character since this is now "day of the tentacle-ified"
+
+## `src\your-first-adventure\rooms-and-interactions\create-the-first-room.md`
+
+- "click the Create room button" no longer correct, it is a + icon now.
+  - out of date screenshot as well
+- "This allows us to set the newly created room as the main scene of the Godot project" I don't see this check box that is mentioned but perhaps it was visible for the first room that was created! I'm not sure!
+- Some of the YFA text is wishy washy on if they expect folks to follow along, and some is more assertive "do this" vs "if you like, do this" "name it whatever you want!" "make sure to name it *"
+- "They can range from a small collectable item all the way to location backgrounds." I think this is phrased oddly
+- "They can range from a small collectable item all the way to location backgrounds." oddly phrased..
+- "By this time you should be able to figure out what to do" I think this kind of language should be used sparingly to reduce noise to signal ratio.
+- "We are going to use this background from the example game."
+  - There is a concept known as the principle of locality. I think that we should link to this background right before it asks you to use it, or in *both* places
