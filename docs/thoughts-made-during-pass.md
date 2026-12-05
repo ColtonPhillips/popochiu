@@ -128,3 +128,12 @@ I started working on the pass on the docs I mentioned.
 - "you can set the baseline and the hotspot's Walk to point" nitpick, missing reference to Look At Point
 - Actually this whole section lacks a look at point reference
 - "When you click on a hotspot, you'll get a message that you can't yet interact with it." maybe should mention that you'll walk to it! We just did that ! :)
+
+## `src\your-first-adventure\rooms-and-interactions\script-your-first-interaction.md`
+
+- "If you ran the game, you may have seen that" A bit late to think of this, but I'm now wondering if the docs are written in mixed past and present tense? My strong preference is to keep everything in present tense that can be kept there
+- More out of date gui images
+- "based on commented templates" if I had a box to click on to remove the example code and just leaves empty functions with "pass" or "command fallback" i would click it :)
+- I won't bother verifying if the template script logic is still accurate. im focussing on english grammar
+- "These last two lines make sure the character finally looks towards the window and says its line." the docs have not introduced the look at method afaik yet
+  - Well it does at the end of the document. Maybe this is sufficent, I'm not really sure. I'm not sure if it is 100% intuitive, but probably at least 80% intuitive lol.
