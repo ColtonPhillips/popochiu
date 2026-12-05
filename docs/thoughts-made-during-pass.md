@@ -110,3 +110,11 @@ I started working on the pass on the docs I mentioned.
 - "By this time you should be able to figure out what to do" I think this kind of language should be used sparingly to reduce noise to signal ratio.
 - "We are going to use this background from the example game."
   - There is a concept known as the principle of locality. I think that we should link to this background right before it asks you to use it, or in *both* places
+- Teaching you how to lock the position of the bg might be helpful here
+
+## `src\your-first-adventure\rooms-and-interactions\add-a-walkable-area.md`
+
+- More issues with copy text referring to buttons no longer existing and now + icon
+- "In the popup window, just name your new walkable area "Floor" (or whatever you find descriptive enough)." you can be more assertive than that!
+- I think the instructions on how to edit polygons is super out of date for walkable areas.
+- The details of how a walkable area works are a bit out of date or unsaid. E.g. what is your active walkable area. Two walkable areas confused the hell out of me. Not immediately clear how to set one as the active one.
