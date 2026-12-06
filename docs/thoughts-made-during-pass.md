@@ -137,3 +137,14 @@ I started working on the pass on the docs I mentioned.
 - I won't bother verifying if the template script logic is still accurate. im focussing on english grammar
 - "These last two lines make sure the character finally looks towards the window and says its line." the docs have not introduced the look at method afaik yet
   - Well it does at the end of the document. Maybe this is sufficent, I'm not really sure. I'm not sure if it is 100% intuitive, but probably at least 80% intuitive lol.
+
+## `src\your-first-adventure\rooms-and-interactions\add-a-prop.md`
+
+- So far nothing mentioned of auto-shape button, maybe that is coming up
+- Missing reference to "look-at point"
+- no mention of obstacle polygon
+- "The assignment of the true value happens only when the prop is created, as soon as you start the game." Personally am curious if this value is restored if a player leaves the room. havent got that far yet.
+
+- "You may be asking yourself if the name of the variable has to be exactly that one. That's not the case: this property is completely custom and Popochiu doesn't care about its name, or even its value. It doesn't even want you to use it." I think this can be said in fewer words.
+  - I wonder what total responsibility or need this docs has to teach the very basics of programming. I think it's probably more than i would naturally put as a seasoned coder. So  I'll leave it
+  - Linking to a basic gdscript tutorial would probably be good practice like hey, we cant teach you everything, post in our faqs channel and go do this primer first
