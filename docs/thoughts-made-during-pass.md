@@ -1,3 +1,5 @@
+# TODO: I NEED TO COME BACK AND DO A DIALOG PASS: DIALOGUE IS USED FOR CONVERSATIONAL SPEECH EVEN IN AMERICAN ENGLISH
+
 # Docs Pass Notes
 
 ## `src\getting-started\what-is-popochiu.md`
@@ -155,3 +157,9 @@ I started working on the pass on the docs I mentioned.
 - out of date click on the **Create Inventory Item**
 - "They have no interaction polygons or similar shapes because representing them in an interactive grid of sorts is the responsibility of the GUI.  " this is oddly phrased...
 - "Save it into your project, in the game/inventory_items/<your inventory item name>/inv_toy_car.png folder, and rename it as you see fit." why offer to rename it? I guess it doesnt hurt to say but not relevant.
+
+## `src\your-first-adventure\inventory\use-inventory-items.md`
+
+- "one more common task" too many one more things in this. just say "One common task"
+- "D.PopsyHouseChat.turn_off_options(["AskBored"])"
+  - This section is referring to turning off dialog options. This has not been introduced yet!!!
