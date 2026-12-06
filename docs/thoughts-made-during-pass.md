@@ -33,8 +33,8 @@ I started working on the pass on the docs I mentioned.
 - The screenshots are numbered, but no text indicates what the numbers mean.
 - "Drawing Popochiu objects": is that really what happens? Maybe it's really meant to say something more like "drawing collision layers, aligning walk-to points". Not too confusing, but a bit confusing.
 - Minor feedback: the page starts using buzzwords that are not yet introduced, like "baseline". Maybe unavoidable.
-  - It would not be as bad if the links didn't take you to TODO pages.
-  - Maybe the "How to read this atlas" part should be above the glossary as a pre-warning.
+    - It would not be as bad if the links didn't take you to TODO pages.
+    - Maybe the "How to read this atlas" part should be above the glossary as a pre-warning.
 
 ## `src\getting-started\understanding-popochiu\understanding-game-objects.md`
 
@@ -61,9 +61,9 @@ I started working on the pass on the docs I mentioned.
 ## `src\your-first-adventure\game-setup\game-setup.md`
 
 - Image has #'d circles that are not defined, relics of older documentation, i think.
-  - Edit: Oh I see that you the following page refers to it. Hmm. Why not repeat the image on this page to easily reference it.
+    - Edit: Oh I see that you the following page refers to it. Hmm. Why not repeat the image on this page to easily reference it.
 - Should this hint or link to how you can edit these choices at a later date? It might be nice for encouraging experimentation. If you choose 9 Verb can you change your mind later?
-  - Though it does a good job of explaining game resolution on next page
+    - Though it does a good job of explaining game resolution on next page
 
 ## `src\your-first-adventure\game-setup\set-game-resolution.md`
 
@@ -81,11 +81,11 @@ I started working on the pass on the docs I mentioned.
 ## `src\your-first-adventure\characters\create-characters.md`
 
 - Screenshots are out of date.
-  - Create Character button is technically correct but it's really a "plus" icon now
+    - Create Character button is technically correct but it's really a "plus" icon now
 - "This is the machine name", bit of an odd phrasing but I know what it means.
 - *** "The GUI template we selected shows the dialog lines as a caption at the bottom of the screen, but other ones show the dialog lines somewhere above the character's head. We are going to see how to position the text for those interfaces that use the over-head dialogs style."
-  - "we selected" - The Your First Adventure section of the documentation did not actually prescribe a particular game setup template
-  - Does this mean that the Dialog Position is just ignored for some gui selections?
+    - "we selected" - The Your First Adventure section of the documentation did not actually prescribe a particular game setup template
+    - Does this mean that the Dialog Position is just ignored for some gui selections?
 - "Since the engine doesn't know how high your sprite is (see "Under the hood" note below), that's for you to decide.?" - feels a bit awkward. Could maybe be appended to the previous sentence. Without context it kinda feels like "wait why is this talking about sprite height" ?
 - dialog position gizmo screenshot is out of date.
 - "The baseline of the text will always match the vertical position identified by the gizmo, so the text will be rendered vertically right above that point." As a first time reader I did my best to understand the under the hood section, and I probably do understand it okay enough, but a picture or two says 1000-2000 words and would make it much more clear!
@@ -104,14 +104,14 @@ I started working on the pass on the docs I mentioned.
 ## `src\your-first-adventure\rooms-and-interactions\create-the-first-room.md`
 
 - "click the Create room button" no longer correct, it is a + icon now.
-  - out of date screenshot as well
+    - out of date screenshot as well
 - "This allows us to set the newly created room as the main scene of the Godot project" I don't see this check box that is mentioned but perhaps it was visible for the first room that was created! I'm not sure!
 - Some of the YFA text is wishy washy on if they expect folks to follow along, and some is more assertive "do this" vs "if you like, do this" "name it whatever you want!" "make sure to name it *"
 - "They can range from a small collectable item all the way to location backgrounds." I think this is phrased oddly
 - "They can range from a small collectable item all the way to location backgrounds." oddly phrased..
 - "By this time you should be able to figure out what to do" I think this kind of language should be used sparingly to reduce noise to signal ratio.
 - "We are going to use this background from the example game."
-  - There is a concept known as the principle of locality. I think that we should link to this background right before it asks you to use it, or in *both* places
+    - There is a concept known as the principle of locality. I think that we should link to this background right before it asks you to use it, or in *both* places
 - Teaching you how to lock the position of the bg might be helpful here
 
 ## `src\your-first-adventure\rooms-and-interactions\add-a-walkable-area.md`
@@ -138,7 +138,7 @@ I started working on the pass on the docs I mentioned.
 - "based on commented templates" if I had a box to click on to remove the example code and just leaves empty functions with "pass" or "command fallback" i would click it :)
 - I won't bother verifying if the template script logic is still accurate. im focussing on english grammar
 - "These last two lines make sure the character finally looks towards the window and says its line." the docs have not introduced the look at method afaik yet
-  - Well it does at the end of the document. Maybe this is sufficent, I'm not really sure. I'm not sure if it is 100% intuitive, but probably at least 80% intuitive lol.
+    - Well it does at the end of the document. Maybe this is sufficent, I'm not really sure. I'm not sure if it is 100% intuitive, but probably at least 80% intuitive lol.
 
 ## `src\your-first-adventure\rooms-and-interactions\add-a-prop.md`
 
@@ -148,8 +148,8 @@ I started working on the pass on the docs I mentioned.
 - "The assignment of the true value happens only when the prop is created, as soon as you start the game." Personally am curious if this value is restored if a player leaves the room. havent got that far yet.
 
 - "You may be asking yourself if the name of the variable has to be exactly that one. That's not the case: this property is completely custom and Popochiu doesn't care about its name, or even its value. It doesn't even want you to use it." I think this can be said in fewer words.
-  - I wonder what total responsibility or need this docs has to teach the very basics of programming. I think it's probably more than i would naturally put as a seasoned coder. So  I'll leave it
-  - Linking to a basic gdscript tutorial would probably be good practice like hey, we cant teach you everything, post in our faqs channel and go do this primer first
+    - I wonder what total responsibility or need this docs has to teach the very basics of programming. I think it's probably more than i would naturally put as a seasoned coder. So  I'll leave it
+    - Linking to a basic gdscript tutorial would probably be good practice like hey, we cant teach you everything, post in our faqs channel and go do this primer first
 
 ## `src\your-first-adventure\inventory\add-an-inventory-item.md`
 
@@ -162,4 +162,12 @@ I started working on the pass on the docs I mentioned.
 
 - "one more common task" too many one more things in this. just say "One common task"
 - "D.PopsyHouseChat.turn_off_options(["AskBored"])"
-  - This section is referring to turning off dialog options. This has not been introduced yet!!!
+    - This section is referring to turning off dialog options. This has not been introduced yet!!!
+
+## `src\your-first-adventure\dialogues\script-your-first-dialogue.md`
+
+- heavily alluded to, it'd be good to explicitely state that dialog trees are globally accessbile
+- Distinction between visible and disabled is not that clear.
+- "It may be useless to say at this point, but keep your option IDs meaningful and "talking" (no pun intended)" what do they mean here?
+- "When the dialog starts, we only have one option (plus the exit line to stop the dialog)." This was not mentioned! its not there by default!
+    - Edit there is a "Bye" not referred to as exit so i was confused
