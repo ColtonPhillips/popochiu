@@ -12,7 +12,7 @@ We are now going to script our first interaction using Godot's **GDScript** lang
 !!! info "Help! I'm not a developer!"
     "API" stands for "Application Programming Interface" and in our context, it's the set of objects and functions that make it very easy to implement all those behaviors common to most adventure games (like making a character talk, or adding an item to the inventory), without knowing the ins and outs of the underlying Godot game engine.
 
-In the room tab of the Popochiu dock, locate the "_Open Script_" icon for the `Window` hotspot (_25_):
+In the room tab of the Popochiu dock, locate the "_Open in Script_" icon for the `Window` hotspot (_25_):
 
 ![Open the hotspot's script](../../assets/images/getting-started/game_stub-room-15-hs_script.png "Open the script for the Window hotspot")
 
