@@ -148,3 +148,10 @@ I started working on the pass on the docs I mentioned.
 - "You may be asking yourself if the name of the variable has to be exactly that one. That's not the case: this property is completely custom and Popochiu doesn't care about its name, or even its value. It doesn't even want you to use it." I think this can be said in fewer words.
   - I wonder what total responsibility or need this docs has to teach the very basics of programming. I think it's probably more than i would naturally put as a seasoned coder. So  I'll leave it
   - Linking to a basic gdscript tutorial would probably be good practice like hey, we cant teach you everything, post in our faqs channel and go do this primer first
+
+## `src\your-first-adventure\inventory\add-an-inventory-item.md`
+
+- `await C.player.say("Better picking them up, before I trip over it!")` I shant change this since it wont match the game sample, but wrong.
+- out of date click on the **Create Inventory Item**
+- "They have no interaction polygons or similar shapes because representing them in an interactive grid of sorts is the responsibility of the GUI.  " this is oddly phrased...
+- "Save it into your project, in the game/inventory_items/<your inventory item name>/inv_toy_car.png folder, and rename it as you see fit." why offer to rename it? I guess it doesnt hurt to say but not relevant.
